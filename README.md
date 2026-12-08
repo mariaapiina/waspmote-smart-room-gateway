@@ -28,6 +28,7 @@ git clone [https://github.com/mariaapiina/waspmote-smart-room-gateway.git](https
 cd waspmote-smart-room-gateway
 pip install -r requirements.txt
 python gateway/gateway_gui.py
+```bash
 
 Configure the serial COM port, baud rate (115200), PAN ID (1234), and channel (0C) from the top bar, then click Avvia Ricezione.
 
