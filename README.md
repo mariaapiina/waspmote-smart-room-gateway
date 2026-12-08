@@ -28,3 +28,9 @@ git clone [https://github.com/mariaapiina/waspmote-smart-room-gateway.git](https
 cd waspmote-smart-room-gateway
 pip install -r requirements.txt
 python gateway/gateway_gui.py
+
+Configure the serial COM port, baud rate (115200), PAN ID (1234), and channel (0C) from the top bar, then click Avvia Ricezione.
+
+### 3. Rifiniture finali sul repository
+* **Pin:** Clicca sul tasto **Pin** in alto a destra nella pagina del repository così comparirà subito in evidenza nella tua home di GitHub[cite: 18].
+* **Topics (Tag):** Clicca sull'ingranaggio accanto ad **About** (a destra) e aggiungi 4-5 tag pertinenti come `iot`, `python`, `waspmote`, `xbee`, `tkinter`, `embedded-systems`[cite: 18].
